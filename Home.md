@@ -8,4 +8,3 @@ This system has been created to help you investigate United Nations-released dat
 - Acquiring sorted list of countries based on a specific variant
 - Plotting the graph of a specific variant of a specific country and saving it as a PDF file
 - Securing a country from further data updates in the future
-- 
