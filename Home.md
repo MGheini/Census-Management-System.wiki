@@ -13,5 +13,6 @@ This system has been created to help you investigate United Nations-released dat
 Also some other use-cases are provided with numbers 10, 11, and 12.
 
 # How to Use the System
-To use the system, you need to have python 3.4 installed.
+In order To use the system, you need to have python 3.4 installed.
+
 To start using the system, run "UI.py". To test a use-case, please enter its number as provided in the overview and to exit, use 'q'.
